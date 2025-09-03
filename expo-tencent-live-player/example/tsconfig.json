@@ -1,0 +1,10 @@
+{
+  "extends": "expo/tsconfig.base",
+  "compilerOptions": {
+    "strict": true,
+    "paths": {
+      "expo-tencent-live-player": ["../src/index"],
+      "expo-tencent-live-player/*": ["../src/*"]
+    }
+  }
+}

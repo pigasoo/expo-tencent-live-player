@@ -1,0 +1,9 @@
+{
+  "platforms": ["apple", "android", "web"],
+  "apple": {
+    "modules": ["ExpoTencentLivePlayerModule"]
+  },
+  "android": {
+    "modules": ["expo.modules.tencentliveplayer.ExpoTencentLivePlayerModule"]
+  }
+}
